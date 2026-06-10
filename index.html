@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my portfolio</title>
+</head>
+<style>
+    body{
+        background-color: black;
+        color: white;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+    }
+    nav {
+        background-color: #333;
+        padding: 10px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 15px;
+    }
+    nav a:hover {
+        color: rgb(113, 113, 238);
+    }
+    .mid {
+        max-width: 1200px;
+        margin: 0  ;
+        padding: 0 20px;
+
+    }
+
+    .mid nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    
+    .name {
+        animation-name: fadeIn;
+        animation-duration: 2s;
+        animation-fill-mode: forwards;
+        animation-delay: 0.5s;
+        color: #38bdf8;
+        text-shadow: 0 0 20px #38bdf8;
+    
+    }
+    @keyframes fadeIn {
+        from {
+            transform: translateX(-40px);
+        }
+        to {
+            transform: translateX(0);
+        }
+
+    }
+     
+     .profile-img {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        margin-left: 50px;
+        animation-name: fadeInImage;
+        animation-duration: 2s;
+        animation-fill-mode: forwards;
+        animation-delay: 1s;
+        border: 6px solid #38bdf8;
+        box-shadow: 0 0 20px #38bdf8;
+     }
+     @keyframes fadeInImage {
+        from {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+     }
+     .whole {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 100px;
+     }
+
+     .intro {
+        margin-left: 200px;
+     }
+
+     .img-1 {
+        margin-right: 200px;
+     }
+     button {
+        background-color: #38bdf8;
+        color: black;
+        border: none;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 20px;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+        margin-left: 200px;
+     }
+        button:hover {
+            background-color: #38bdf8;
+            box-shadow: 0 0 10px #38bdf8;
+        }
+</style>
+<body>
+    <div class="top">
+     <div class="mid">
+    
+          <nav>
+               <a href="index.html">Home</a>
+               <a href="about.html">About</a>
+               <a href="gallery.html">Skills</a>
+              <a href="contact.html">contact</a>
+          </nav>
+     </div>
+
+     <div class="whole"> 
+    
+     <div class="intro">
+     
+             <h1 class="name">Aarbin Nayaju</h1>
+ 
+              
+ 
+            <P class="body">Warm welcome to you all.<br> morning/afternoon/Evening.
+               Hello my name is Aarbin Nayaju.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+           </P>
+     </div>
+
+        <div class="img-1"> 
+                      <img class="profile-img" src="Gemini_Generated_Image_qlmy0wqlmy0wqlmy.png" >
+       </div>
+       </div>
+       <button onclick="window.location.href='about.html'">Learn more </button>
+ </div>
+
+ 
+</body>
+</html> 

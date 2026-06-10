@@ -1,0 +1,151 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{
+        background-color: black;
+        color: white;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+    }
+    nav {
+        background-color: #333;
+        padding: 10px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 15px;
+    }
+    nav a:hover {
+        color: rgb(113, 113, 238);
+    }
+    .mid {
+        max-width: 1200px;
+        margin: 0  ;
+        padding: 0 20px;
+
+    }
+
+    .mid nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .profile-img {
+        width: 250px;
+        height: 250px;
+        border-radius: 40%;
+        margin-left: 50px;
+        animation-name: fadeInImage;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-delay: 0.5s;
+        border: 6px solid #38bdf8;
+        box-shadow: 0 0 20px #38bdf8;
+      }
+      @keyframes 
+          fadeInImage {
+         0%{
+            transform: translateY(0px);
+         }
+         50%{
+            transform: translateY(-10px);
+         }
+
+         100%{
+            transform: translateY(0px);
+         }
+      }
+       .me{
+        margin-left: 50px;
+        animation-name: fadeInText;
+        animation-duration: 2s;
+        animation-fill-mode: forwards;
+        animation-delay: 0.5s;
+        
+       }
+       .profile {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+       }
+       h1{
+        display: inline-block;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 50px;
+        COLOR: gray;
+        
+       }
+       .aboutme {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: 100px;
+       }
+
+         @keyframes fadeInText {
+          from {
+                opacity: 0;
+                transform: translateY(20px);
+          }
+          to {
+                opacity: 1;
+                transform: translateY(0);
+          }
+        }
+        .icon{
+            margin-left: 310px;
+            box-shadow: #38bdf8;
+
+        }
+       .i-1{
+        padding-right: 10px;
+       }
+       
+    </style>
+ </head>
+ <body>
+    <div class="whole-1">
+    <div class="mid">
+    
+          <nav>
+               <a href="index.html">Home</a>
+               <a href="about.html">About</a>
+               <a href="gallery.html">Skills</a>
+              <a href="contact.html">contact</a>
+          </nav>
+     </div>
+        <div class="aboutme">-
+        <div class="profile">
+            <img class="profile-img" src="1000000424.png" >
+        </div>
+        <div class="me">
+            
+            <h1>About Me</h1>
+            <p>Hello! I'm a passionate web developer . I have experience in HTML, CSS, and JavaScript,
+              and I'm always eager to learn new technologies and improve my skills. 
+              In my free time, I enjoy exploring new design trends and working on personal
+               projects to enhance my portfolio.</p>
+          </div>
+     </div>
+     <div class="icon">
+        <a class="i-1"  href="https://www.instagram.com/nayajuaarbin?igsh=MXQ5eTh3NHpjYmk2eA==">
+            <img src="i-removebg-preview.png" width="40px" height="40px">
+         </a>
+         <a href="https://www.facebook.com/share/18zRYbu7C8/"> 
+            <img src="i-1-removebg-preview.png" width="40px" height="40px">
+         </a>
+         <a href="https://youtube.com/@aarbinnayaju5245?si=43THlnUGBMyQXtTb">
+            <img src="i-2-removebg-preview.png" width="50px" height="40px">
+         </a>
+
+        
+     </div>
+    </div>
+ </body>
+ </html>
